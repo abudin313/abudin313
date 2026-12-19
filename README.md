@@ -12,7 +12,7 @@
 
 <!-- ==================== PROFILE VIEWS & BADGES ==================== -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abudin313&label=PROFILE+VIEWS&color=70a5fd&style=for-the-badge" alt="Profile Views" />
+  <img src="images/ME.jpg" width="300" alt="My Photo" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/abudin313?label=FOLLOWERS&color=bf91f3&style=for-the-badge&logo=github" alt="Followers" />
   <img src="https://img.shields.io/github/stars/abudin313?label=STARS&color=38bdae&style=for-the-badge&logo=github" alt="Stars" />
 </p>
@@ -20,15 +20,8 @@
 ---
 
 ### 👨‍💻 About Me
-<p> Abeddin Mosawi </p> 
-
-```yaml
-
-name: abudin313
-location: Planet Earth 🌍
-focus:
-  - Building responsive web & software projects
-  - Exploring modern frameworks & developer tools
-  - Writing clean, maintainable, and efficient code
-current_goal: Leveling up every single day 🚀
-fun_fact: I turn caffeine & curiosity into working code.
+  <p> Abeddin Mosawi </p> 
+  <h3> Focus:</h3>
+  <h5>- Building responsive web & software projects</h5>
+  <h5>- Exploring modern frameworks & developer tools </h5>
+  <h5>  - Writing clean, maintainable, and efficient code </h5>
