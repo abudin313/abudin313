@@ -5,7 +5,7 @@
 
 <!-- ==================== PROFILE PHOTO ==================== -->
 <p align="center">
-  <img src="images/ME.jpg" width="300" alt="My Photo" />
+  <img src="https://github.com/abudin313.png" width="220" alt="Abeddin Mosawi" />
 </p>
 
 <!-- ==================== TYPING ANIMATION ==================== -->
@@ -24,11 +24,28 @@
 
 ---
 
-
-
 ### 👨‍💻 About Me
-  <p> Abeddin Mosawi </p> 
-  <h3> Focus:</h3>
-  <h5>- Building responsive web & software projects</h5>
-  <h5>- Exploring modern frameworks & developer tools </h5>
-  <h5>  - Writing clean, maintainable, and efficient code </h5>
+<p>Abeddin Mosawi</p>
+<h3>Focus:</h3>
+<h5>- Building responsive web & software projects</h5>
+<h5>- Exploring modern frameworks & developer tools</h5>
+<h5>- Writing clean, maintainable, and efficient code</h5>
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,python,git,github,vscode,figma,linux&theme=dark&perline=7" alt="Tech Stack" />
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=abudin313&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=1a1b27" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abudin313&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Top Languages" />
+</p>
+
+<p
