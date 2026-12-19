@@ -8,12 +8,7 @@
   <img src="https://github.com/abudin313.png" width="220" alt="Abeddin Mosawi" />
 </p>
 
-<!-- ==================== TYPING ANIMATION ==================== -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&random=false&width=600&lines=Hi%2C+I'm+Abeddin+Mosawi!+🚀;Passionate+about+Clean+Code+%26+Design;Always+Learning+%26+Exploring+New+Tech;Let's+Build+Something+Amazing+Together!" alt="Typing SVG" />
-  </a>
-</p>
+
 
 <!-- ==================== PROFILE VIEWS & BADGES ==================== -->
 <p align="center">
