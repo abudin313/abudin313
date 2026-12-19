@@ -34,15 +34,6 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,python,git,github,vscode,figma,linux&theme=dark&perline=7" alt="Tech Stack" />
 </p>
 
----
-
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=abudin313&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=1a1b27" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abudin313&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Top Languages" />
-</p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=abudin313&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak" />
 </p>
